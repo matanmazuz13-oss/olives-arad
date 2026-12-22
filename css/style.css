@@ -655,3 +655,6 @@ body.cookie-open .book-float{opacity:0;pointer-events:none}
 .foot-logo small{font-family:inherit;font-size:14px;letter-spacing:.2em}
 @media (max-width:440px){.brand .logo{width:104px}}
 body.contrast .head.solid .brand .logo{color:#4f4c1c}
+/* a dismissed cookie notice must not keep catching taps (display:flex beats the hidden attribute) */
+.cookie[hidden]{display:none}
+.cookie:not(.in){pointer-events:none}
